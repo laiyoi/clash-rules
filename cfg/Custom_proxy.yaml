@@ -1,0 +1,122 @@
+payload:
+  - DOMAIN,www.south-plus.net
+  - DOMAIN,t.me
+  - DOMAIN-SUFFIX,diwodiwo.xyz
+  - DOMAIN-SUFFIX,iwara.tv
+  - DOMAIN-SUFFIX,picacomic.com
+  - DOMAIN,bika-img.ggo.icu
+  - DOMAIN,bika-api.ggo.icu
+  - DOMAIN,bika2-api.ggo.icu
+  - DOMAIN-SUFFIX,viva-la-vita.org
+  - DOMAIN-SUFFIX,dlsite.com
+  - DOMAIN-SUFFIX,fantia.jp
+  - DOMAIN-SUFFIX,fanza.jp
+  - DOMAIN-SUFFIX,akinator.com
+  - DOMAIN-SUFFIX,ipify.org
+  - DOMAIN,deb.debian.org
+  - DOMAIN-SUFFIX,metacubex.ones
+
+  - DOMAIN-SUFFIX,coomer.su
+  - DOMAIN-SUFFIX,coomer.st
+  - DOMAIN-SUFFIX,coomerfans.com
+  - DOMAIN-SUFFIX,kemono.cr
+
+  - DOMAIN,npa-twm-tpe-02.twm.geforcenow.nvidiagrid.net
+  - DOMAIN,gx-target-experiments-frontend-api.gx.nvidia.com
+  - DOMAIN,prod.otel.kaizen.nvidia.com
+  - DOMAIN-SUFFIX,onlyfans.com
+  - DOMAIN-SUFFIX,njav.tv
+  - DOMAIN-SUFFIX,missav.ws
+  - DOMAIN-SUFFIX,missav123.com
+  - DOMAIN-SUFFIX,missav.live
+  - DOMAIN-SUFFIX,surrit.com
+  - DOMAIN-SUFFIX,greasyfork.org
+  - DOMAIN-SUFFIX,xslist.org
+  - DOMAIN-SUFFIX,lastwar.com
+  - DOMAIN-SUFFIX,lastwarapp.com
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,openwrt.org
+  - DOMAIN-SUFFIX,websim.com
+  - DOMAIN-SUFFIX,jvrporn.com
+  - DOMAIN-SUFFIX,airav.io
+  - DOMAIN-SUFFIX,gnu.org
+  - DOMAIN-SUFFIX,itch.io
+  - DOMAIN,downloads.acxcdn.com
+  - DOMAIN-SUFFIX,llgjc1.com
+  - DOMAIN-SUFFIX,llg01.com
+  - DOMAIN-SUFFIX,llgjc.xyz
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,saojc.xyz
+  - DOMAIN-SUFFIX,cdn.kernel.org
+  - DOMAIN-SUFFIX,erome.com
+  - DOMAIN-SUFFIX,redgifs.com
+  - DOMAIN-SUFFIX,sexlikereal.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,transhub.to
+  - DOMAIN-SUFFIX,fansly.com
+  - DOMAIN-SUFFIX,sissy.game
+  - DOMAIN-SUFFIX,xvideos3.com
+  - DOMAIN-SUFFIX,thekbjcam.com
+  - DOMAIN-SUFFIX,unity.com
+  - DOMAIN-SUFFIX,ecency.com
+  - DOMAIN-SUFFIX,reddit.com
+  - DOMAIN-SUFFIX,archive.org
+  - DOMAIN-SUFFIX,pornolab.net
+  - DOMAIN-SUFFIX,plab.site
+  - DOMAIN-KEYWORD,rutracker
+  - DOMAIN-SUFFIX,tokyomotion.net
+  - DOMAIN-SUFFIX,vrporn.com
+  - DOMAIN-SUFFIX,nyaa.si
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-KEYWORD,nhentai
+  - DOMAIN-SUFFIX,z-library.sk
+  - DOMAIN-SUFFIX,usercontent.goog
+
+  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,101play.cc
+  - DOMAIN-SUFFIX,100adults.com
+
+  # Mod Site
+  - DOMAIN-SUFFIX,thunderstore.io
+  - DOMAIN-SUFFIX,beatsaver.com
+  - DOMAIN-SUFFIX,nexus-cdn.com
+  - DOMAIN-SUFFIX,nexusmods.com
+
+  # Modrinth
+  - DOMAIN-SUFFIX,modrinth.com
+  - DOMAIN-SUFFIX,api.modrinth.com
+  - DOMAIN-SUFFIX,cdn.modrinth.com
+
+  - DOMAIN,images.steamusercontent.com
+
+  - DOMAIN-KEYWORD,ikuuu
+  - DOMAIN-SUFFIX,xn--mes358aby2apfg.com
+
+  # image bed
+  - DOMAIN-SUFFIX,xxxwebdlxxx.org
+  - DOMAIN-SUFFIX,xxxwebdlxxx.top
+  - DOMAIN-SUFFIX,trafficimage.club
+
+  # ASMR.one
+  - DOMAIN-SUFFIX,asmr.one
+  - DOMAIN-SUFFIX,asmr-100.com
+  - DOMAIN-SUFFIX,asmr-200.com
+  - DOMAIN-SUFFIX,asmr-300.com
+
+  - DOMAIN-SUFFIX,wikipedia.org
+
+  # CurseForge
+  - DOMAIN-SUFFIX,curseforge.com
+  - DOMAIN-SUFFIX,cursecdn.com
+  - DOMAIN-SUFFIX,forgecdn.net
+  - DOMAIN-SUFFIX,edge.forgecdn.net
+  - DOMAIN-SUFFIX,api.curseforge.com
+
+  - DOMAIN-SUFFIX,thepiratebay.org
+  - DOMAIN-SUFFIX,reimu.net
+  - DOMAIN-SUFFIX,2dfan.com
+  - DOMAIN-SUFFIX,gamebanana.com
+
+  # MC Mods
+  - DOMAIN-SUFFIX,maven.neoforged.net
+  - DOMAIN,api.foojay.io
